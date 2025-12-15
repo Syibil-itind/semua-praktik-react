@@ -1,0 +1,41 @@
+/* File: src/App.css */
+.App { /* [cite: 91] */
+  max-width: 800px; /* [cite: 92] */
+  margin: 0 auto; /* [cite: 93] */
+  padding: 20px; /* [cite: 94] */
+  font-family: Arial, sans-serif; /* [cite: 95] */
+}
+
+.student-info, .courses, .time, .status { /* [cite: 97] */
+  background-color: #f5f5f5; /* [cite: 98] */
+  padding: 15px; /* [cite: 99] */
+  margin: 10px 0; /* [cite: 100] */
+  border-radius: 8px; /* [cite: 101] */
+  border-left: 4px solid #007bff; /* [cite: 102] */
+}
+
+.alert { /* [cite: 105] */
+  background-color: #fff3cd; /* [cite: 106] */
+  border: 1px solid #ffeaa7; /* [cite: 107] */
+  padding: 15px; /* [cite: 108] */
+  border-radius: 5px; /* [cite: 109] */
+  color: #856404; /* [cite: 110] (warna disesuaikan dari gambar) */
+}
+
+.profile-header { /* [cite: 111] */
+  text-align: center; /* [cite: 112] */
+  margin-bottom: 20px; /* [cite: 113] */
+}
+
+.avatar { /* [cite: 116] */
+  width: 100px; /* [cite: 117] */
+  height: 100px; /* [cite: 118] */
+  border-radius: 50%; /* [cite: 119] */
+  object-fit: cover; /* [cite: 120] */
+}
+
+.profile-details { /* [cite: 121] */
+  background-color: #e8f5e9; /* [cite: 123] */
+  padding: 15px; /* [cite: 124] */
+  border-radius: 8px; /* [cite: 125] */
+}
